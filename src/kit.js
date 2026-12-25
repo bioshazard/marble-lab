@@ -20,12 +20,16 @@ export function frame(x,y){
 }
 export function dir(a,v){return v.clone().multiply(V(1,1,a.flip)).applyQuaternion(rot(a))}
 export function point(a,v){return dir(a,v).add(pos(a))}
+// A flat runout lets the marble settle before the closed outlet ring.
+export const stair={first:6.55/D.edgeMM,run:(2*D.edgeMM-2*6.55-34)/D.edgeMM,count:8}
+export const stairProgress=x=>Math.min(1,Math.max(0,(x-stair.first)/stair.run))
 export const curve=(k,t)=>{
  if(k==='turn'||k==='u'){
    const r=t*Math.PI*(k==='u'?1:.5)
    return V(.5*Math.sin(r),0,.5*(1-Math.cos(r)))
  }
- if(k==='slope'||k==='steps') return V(t*2,-t*t*(3-2*t),0)
+ if(k==='steps')return V(t*2,-stairProgress(t*2),0)
+ if(k==='slope') return V(t*2,-t*t*(3-2*t),0)
  if(k==='funnel')return V(D.neck*t,-.5*t,.5*t)
  return V(t*(k==='long'?2:1),0,0)
 }
@@ -72,7 +76,7 @@ export function trackPoints(a,entry=0){
  }else{
    for(let i=0;i<=48;i++) {
      let t=i/48,p=curve(k,t)
-     if(k==='steps')p.y+=Math.sin(Math.PI*8*t)**2*.024
+     if(k==='steps')p.y+=Math.sin(Math.PI*stair.count*stairProgress(p.x)*2)*.012
      pts.push(p)
    }
    if(entry===1)pts.reverse()

@@ -1,7 +1,7 @@
 import * as T from 'three'
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js'
 import { mergeGeometries,mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js'
-import { V,X,Y,Z,D,frame,curve,localPorts,kit,colors,joint } from './kit.js'
+import { V,X,Y,Z,D,frame,curve,stair,stairProgress,localPorts,kit,colors,joint } from './kit.js'
 const PI=Math.PI, tau=2*PI
 // Surface tint is applied after mesh lookup. A single mold per catalog entry
 // contains its shell, seams, molded rims, snap tabs and (for squares) magnets.
@@ -163,13 +163,12 @@ function mold(k){
    push(new T.SphereGeometry(D.ball,40,24),'ball')
  }else{
    const ports=localPorts(k)
-   const channel=(path,side,up,steps=36,stairs=false)=>{
+   const channel=(path,side,up,steps=36)=>{
      const rows=range(steps,(t,i)=>{
        const c=path(t),l=side(t),h=up(t)
        return range(24,(u,j)=>{
          const a=PI*u
-         let y=-Math.sin(a)*D.tube
-         if(stairs&&(j===0||j===24))y=Math.max(-.12,Math.min(.16,-Math.floor(t*8+.001)/8-c.y))+.04
+         const y=-Math.sin(a)*D.tube
          return c.clone().addScaledVector(l,Math.cos(a)*D.tube).addScaledVector(h,y)
        })
      })
@@ -204,11 +203,25 @@ function mold(k){
      push(meshOf([arc(.78,-.136,-PI*.55,PI*1.10),lip]))
      edge(lip,.012)
      push(ring(.246,.012).rotateX(PI/2),'trim',V(D.neck,-.396,.5))
+   }else if(k==='steps'){
+     const {first,run,count}=stair,rows=[]
+     for(let i=0;i<=count;i++){
+       const a=i===0?D.half:first+run*(i-.5)/count
+       const b=i===count?2-D.half:first+run*(i+.5)/count
+       for(const x of [a,b])rows.push(range(24,t=>V(x,-i/count-D.bore*Math.sin(PI*t),D.bore*Math.cos(PI*t))))
+     }
+     push(meshOf(rows))
+     const rim=[D.half,first,first+run,2-D.half]
+     for(const side of [-1,1]){
+       const lip=rim.map(x=>V(x,-stairProgress(x)+.025,D.tube*side))
+       edge(lip,.011)
+       push(meshOf(rim.map((x,i)=>[lip[i],V(x,-stairProgress(x)-.084,D.tube*side)])))
+     }
    }else{
      const length={turn:PI/4,u:PI/2,long:2,short:1}[k]||2
      const t2=t=>D.half/length+t*(1-2*D.half/length)
      const tangent=t=>curve(k,t2(t)+.0001).sub(curve(k,t2(t)-.0001)).normalize()
-     channel(t=>curve(k,t2(t)),t=>tangent(t).cross(Y).normalize(),t=>tangent(t).cross(Y).normalize().cross(tangent(t)),({steps:85,long:3,short:3,turn:18,u:32})[k]||28,k==='steps')
+     channel(t=>curve(k,t2(t)),t=>tangent(t).cross(Y).normalize(),t=>tangent(t).cross(Y).normalize().cross(tangent(t)),({long:3,short:3,turn:18,u:32})[k]||28)
    }
    ports.forEach((p,i)=>flange(p,k==='funnel'&&i===1))
  }

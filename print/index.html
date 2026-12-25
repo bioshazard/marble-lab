@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D print catalog · Marble Lab</title>
+<meta name="description" content="Download printable marble run tracks, connectors and a peg fit test. Preview each STL in 3D or grab the whole set.">
+</head><body>
+<header><div class="wrap bar">
+<a href="../" id="brand"><svg viewBox="0 0 52 48" width="47" height="45" aria-hidden="true">
+ <defs><linearGradient id="tube" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#42cbff"/><stop offset=".6" stop-color="#2776ff"/><stop offset="1" stop-color="#394bf6"/></linearGradient><radialGradient id="red" cx=".3" cy=".21" r=".8"><stop stop-color="#ffb380"/><stop offset=".44" stop-color="#ff6352"/><stop offset="1" stop-color="#f52c56"/></radialGradient></defs>
+ <path d="M9 29C4 17 38 5 46 14C55 25 13 45 8 31C5 25 17 20 24 19" fill="none" stroke="url(#tube)" stroke-width="6" stroke-linecap="round"/>
+ <path d="M5 28C4 38 17 46 33 38Q43 33 45 25C34 34 12 42 5 28" fill="#284bf0"/>
+ <circle cx="19" cy="12" r="10" fill="white"/><circle cx="19" cy="12" r="8" fill="url(#red)"/><ellipse cx="16.3" cy="9" rx="2.4" ry="1.7" transform="rotate(-33 16 9)" fill="#fff9ef"/>
+ </svg>Marble&nbsp;<span>Lab</span></a>
+<nav><button id="guide"><i data-icon="book"></i>Print guide</button><a href="../" class="builder"><i data-icon="arrow"></i><span>Back to </span>builder</a></nav>
+</div></header>
+<main class="wrap">
+<section class="intro">
+<div><h1>3D print catalog</h1>
+<p>16 printable designs in STL format. All dimensions in millimeters.</p></div>
+<a id="zip" class="primary action" download><i data-icon="download"></i>Download all <span>ZIP</span></a>
+</section>
+<section class="first">
+<div class="art"><img id="gauge" alt="Two pegs and three fit strips"></div>
+<div class="info"><h2>Test the fit first</h2>
+<p>Print the sample at 100% scale. Start with the 3-dot strip and work down until both pegs hold snugly. <button id="fitGuide">Fit guide</button></p></div>
+<a id="sample" class="action secondary" download><i data-icon="download"></i>Fit test STL</a>
+</section>
+<div class="filters">
+<div id="groups" role="group" aria-label="Filter parts"></div>
+<button id="check"><i data-icon="sliders"></i>Check tolerances</button><label>Socket fit <select id="fit" aria-label="Socket fit">
+<option value="0">Snug · 1 dot</option><option value="1" selected>Standard · 2 dots</option><option value="2">Easy · 3 dots</option>
+</select><i data-icon="chevron"></i></label>
+</div>
+<section id="cards" aria-label="Printable parts"></section>
+<footer>Experimental FDM parts for adult makers. Fit with retail pieces is unverified. Keep small parts away from young children. <a id="notes" download>Download print notes</a></footer>
+</main>
+<dialog id="manual"><button class="close" aria-label="Close"><i data-icon="close"></i></button>
+<h2>Print guide</h2>
+<p>Start with PETG, a 0.4 mm nozzle, 0.2 mm layers and four perimeters. Use millimeters and 100% scale. Keep the same settings for the fit test and the final run.</p>
+<h3>Choose your sockets</h3>
+<p>Print the four bodies in the fit test. Clear supports, then try the 3-dot strip first. Work down to the loosest strip that sits flush and stays on with gentle handling. Stop if a part cracks or turns white.</p>
+<div class="options"><button data-fit="2">••• Easy</button><button data-fit="1">•• Standard</button><button data-fit="0">• Snug</button></div>
+<p>Your choice changes the square, octagon and ring downloads. The ZIP includes all three fits. If none fit, check your printer’s hole compensation. Scaling the plate changes the peg spacing.</p>
+<h3>Connect the parts</h3>
+<p>Insert both pegs with one empty socket between them. Move over one hole to turn 45°. The 3 mm pegs meet a 6.3 mm plate from either side. Small ribs grip the pegs by friction. Replace worn plates.</p>
+<p>Use two matching halves for columns. Use two clips per tile seam. Choose flat, 45° from flat, or a 90° corner. Try the small clip test before printing full tiles. Narrow cable ties also fit the slots. Support elevated tracks separately.</p>
+<h3>Before you print a full run</h3>
+<p>These are digitally checked prototypes. Physical fit and retail compatibility are unverified. Keep small parts and marbles away from young children.</p>
+<a class="secondary action" id="guideFile" download><i data-icon="download"></i>Download print notes</a>
+</dialog>
+<dialog id="calculator"><button class="close" aria-label="Close"><i data-icon="close"></i></button>
+<h2>Check tolerances</h2>
+<p>Estimate how the 5.60 mm pegs will fit. Use measurements from your printer or try different values. The defaults are examples.</p>
+<label for="bias">Hole undersize <b id="biasVal"></b></label>
+<input type="range" id="bias" min="-0.2" max="0.5" value="0.10" step=".01">
+<label for="spread">Diameter error per part <b id="spreadVal"></b></label>
+<input type="range" id="spread" min="0" max="0.30" value=".05" step=".01">
+<h3>Clearance across the ribs</h3>
+<table><tbody>
+<tr><th>Snug</th><td class="outcome"></td><td></td></tr>
+<tr><th>Standard</th><td class="outcome"></td><td></td></tr>
+<tr><th>Easy</th><td class="outcome"></td><td></td></tr>
+</tbody></table>
+<p>Negative values mean the ribs must compress. Positive values leave a gap. This worst-case range adds both diameter errors. It cannot predict grip, layer strength or wear.</p>
+<h3>Digital roll tests</h3>
+<p>A free sphere cleared the stairs and smooth slope in 36 trials each, across a ring and into a short slide. We varied ball size, entry speed, lateral offset, friction and bounce. <a id="tests">View simulation data</a></p>
+<a href="./" id="trySample" class="action primary" download>Download fit test</a>
+</dialog>
+<dialog id="detail"><button class="close" aria-label="Close"><i data-icon="close"></i></button>
+<div id="viewport"></div>
+<div class="detailinfo"><h2></h2><div class="size"></div><p></p>
+<a class="primary action" id="one" download><i data-icon="download"></i>Download STL</a></div>
+</dialog>
+<script type="module" src="./catalog.js"></script>
+</body></html>

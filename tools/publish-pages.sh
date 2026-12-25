@@ -10,9 +10,15 @@ npm test
 npm run build
 git fetch origin refs/heads/gh-pages
 parent=$(git rev-parse FETCH_HEAD)
-html=$(git hash-object -w dist/index.html)
-empty=$(git hash-object -w --stdin </dev/null)
-tree=$(printf '100644 blob %s\t.nojekyll\n100644 blob %s\tindex.html\n' "$empty" "$html" | git mktree)
+# Stage the complete site (including the printable catalog) in an isolated index.
+stage=$(mktemp -d)
+trap 'rm -rf "$stage"' EXIT
+export GIT_INDEX_FILE="$stage/index"
+touch dist/.nojekyll
+git --work-tree="$PWD/dist" add --force --all
+tree=$(git write-tree)
+git cat-file -e "$tree:index.html"
+git cat-file -e "$tree:print/marble-lab-stl.zip"
 if [[ "$tree" == "$(git rev-parse "$parent^{tree}")" ]]; then
   echo "This build is already published."
   exit 0

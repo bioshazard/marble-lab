@@ -1,4 +1,4 @@
-import {V,X,Y,Z,D,frame,part,cover,ports,connector,point,trace} from './kit.js'
+import {V,X,Y,Z,D,frame,part,curve,cover,ports,connector,point,trace} from './kit.js'
 const right=d=>V(-d.z,0,d.x)
 const advance=(p,d,l)=>p.clone().addScaledVector(d,l)
 const flat=(p,d,k,c,flip=1)=>part(k,c,p,frame(d,Y),flip)
@@ -61,8 +61,9 @@ function assemble(moves,height=3,last='long',variant=0){
    add(part('oct',tint(6),foot))
    for(const side of [-1,1])add(part('short',tint(1),foot,frame(Y,X.clone().multiplyScalar(side))))
  }else add(part('oct',tint(6),outlet))
+ const drop=pieces.find(a=>a.k==='slope'||a.k==='steps')
  const balls=[part('ball',5,point(top,V(.36,.008,0))),
-   part('ball',0,point(pieces.find(a=>a.k==='slope'||a.k==='steps'),V(.54,-.213,0))),
+   part('ball',0,point(drop,drop.k==='steps'?curve('steps',.27):V(.54,-.213,0))),
    part('ball',6,advance(end,d,.63))]
  add(...balls)
  return pieces

@@ -151,3 +151,8 @@ dialog footer{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}
 .marker.edge{width:12px;height:12px;border-width:2px;background:#09aa94}
 .marker.hot{background:#16cc73;box-shadow:0 0 0 6px #28dc8844}
 #swatches button:hover{background:var(--color)}
+.printing{display:inline-flex;gap:8px;align-items:center;font-weight:780;text-decoration:none;color:#455874;padding:9px 11px;border-radius:10px;white-space:nowrap}
+.printing:hover{color:#2662ed;background:#eef3fa}
+.menu-print{width:100%}
+@media(max-width:1110px){.printing span{display:none}}
+@media(max-width:940px){header>.printing{display:none}}
