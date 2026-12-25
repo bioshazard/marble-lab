@@ -1,0 +1,27 @@
+{
+  "name": "marble-lab",
+  "version": "0.1.0",
+  "description": "A Three.js marble run builder with magnetic tiles and 45° snapping.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "vite build",
+    "dev": "vite",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@fontsource-variable/nunito-sans": "^5.3.1",
+    "lucide": "^1.96.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module",
+  "homepage": "https://bios.dev/marble-lab/"
+}
