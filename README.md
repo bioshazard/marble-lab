@@ -38,4 +38,4 @@ Use Node 22 and `npm ci`. Run `npm run dev` for development. Run `npm run build`
 
 ## Deployment
 
-GitHub Actions runs the tests and builds the standalone game on pushes to `main`. The deploy job publishes `dist/` to GitHub Pages. You can also run **Deploy to GitHub Pages** manually from the Actions tab.
+The [GitHub Pages action](https://github.com/bioshazard/marble-lab/actions) publishes the root of the `gh-pages` branch to [bios.dev/marble-lab](https://bios.dev/marble-lab/). From a clean checkout, run `npm ci` and `npm run deploy:pages` to test, bundle and push the site to that branch. GitHub then runs the deployment automatically. A push to `main` alone does not update the site in this mode.
