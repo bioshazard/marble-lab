@@ -1,0 +1,62 @@
+MARBLE LAB  /  FDM PRINT GUIDE
+https://bios.dev/marble-lab/print/
+
+These are experimental parts for an adult maker. The set has been checked
+digitally but has not been printed or tested for compatibility with retail
+pieces. Keep the marble and small parts away from young children.
+
+Print the fit test first
+1. Import fit-test.stl in millimeters at 100%. Keep all four bodies.
+   Use the same filament, orientation and slicer settings as the final parts.
+   Start with PETG, a 0.4 mm nozzle, 0.2 mm layers and 4 perimeters. Support
+   the projecting pins and arch where needed. Keep supports out of sockets.
+2. Clear the support material and deburr the holes. Test the 3-dot strip
+   first. Press both pegs straight in by hand. Check both faces. If loose,
+   try the 2-dot strip and then 1 dot. Stop if a part whitens or cracks.
+3. Choose the loosest strip that seats flat and stays attached under gentle
+   handling. Only the three connectors change between fits. Never scale
+   the entire connector to adjust fit, as that changes the spacing too.
+
+    1 dot    snug        5.50 mm across rib tips
+    2 dots   standard    5.70 mm
+    3 dots   easy        5.90 mm
+
+If none work, check printer calibration, first-layer expansion and hole
+compensation. Retest after adjusting the slicer. Repeated use can wear
+the ribs. Replace a loose plate. This is a friction joint, not a latch.
+
+Assemble
+Each track has two 5.6 mm pegs per half-flange, on a 49.5 mm pitch circle.
+The 3.0 mm pegs enter either side of a 6.3 mm plate. Align both pegs with
+holes 90 degrees apart (skip one socket). Each shift of one hole is 45
+degrees. Keep the track opening up. Use a plate between track ends.
+Two matching straight halves form a column. Turn a second elbow end for
+end and invert it to make a closed turn. For the opposite funnel hand,
+mirror the funnel in your slicer. Square plates have slots for narrow
+cable ties in place of magnets. Support elevated tracks independently.
+
+Slicing
+Print clip-test.stl first for two tile samples and one 90-degree clip.
+Place the two beveled edges together at 90 degrees with the clip inside.
+Use flat clips, 45-degree clips (135 degrees inside) or 90-degree
+corner clips on the supplied flat side in PETG.
+Use two clips per edge. For corners put the clip inside the corner, then
+press each tile onto a leg from the outside. The legs have small barbs.
+Do not force them. Narrow cable ties can substitute for clips.
+
+The STLs are in millimeters, with Z up. Measure the square at 75 mm.
+Lay connectors flat. For flat channels, rotate the model so the two
+straight rims lie on the bed, with the trough facing down like the test
+piece. Preview bridges and add supports beneath overhangs, especially
+pegs. For slopes and stairs, try printing on the side with supports.
+Support the underside of the funnel and its outlet. Keep the rolling
+surface clean and smooth. The printed ball is a dimensional reference.
+A smooth 30 to 31 mm ball is preferable for rolling tests.
+
+Digital checks
+The eight-step stairway has a 34 mm extra runout before the exit ring.
+We simulated a rigid sphere on each of the stair and smooth slope STLs,
+through a standard ring and onto a short slide. The digital tests cover
+30, 30.9 and 31 mm balls, 0.15 to 0.60 m/s entry speeds and two contact
+settings. Printed friction, spring retention and strength still need testing.
+The catalog has a diameter tolerance calculator and the raw roll results.

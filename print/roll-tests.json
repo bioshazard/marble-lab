@@ -1,0 +1,1014 @@
+{
+  "stair-slide": [
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.3,
+        -0.48,
+        24.71
+      ],
+      "maxSpeed": 0.7694521607499514
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.18,
+        -1.39,
+        24.97
+      ],
+      "maxSpeed": 0.7841061352319307
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.3,
+        -1.82,
+        25.73
+      ],
+      "maxSpeed": 0.7739411310160562
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.33,
+        1.62,
+        25.6
+      ],
+      "maxSpeed": 0.8097181606009661
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.38,
+        -0.73,
+        25.27
+      ],
+      "maxSpeed": 0.7600466294704604
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.36,
+        -0.5,
+        25.22
+      ],
+      "maxSpeed": 0.7428398631152854
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.05,
+        0.79,
+        24.77
+      ],
+      "maxSpeed": 0.7780713943545198
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.49,
+        1.3,
+        24.92
+      ],
+      "maxSpeed": 0.8528516118334586
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.19,
+        0.02,
+        25.13
+      ],
+      "maxSpeed": 0.8741106794993334
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.07,
+        -0.93,
+        25.28
+      ],
+      "maxSpeed": 0.9396698320288488
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.06,
+        -1.68,
+        25.69
+      ],
+      "maxSpeed": 0.8282091242279527
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.09,
+        -2.01,
+        25.95
+      ],
+      "maxSpeed": 0.8985891319888497
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.23,
+        -0.09,
+        24.68
+      ],
+      "maxSpeed": 0.990397880896075
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.17,
+        -1.97,
+        25.28
+      ],
+      "maxSpeed": 0.9077186954636548
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.42,
+        0.43,
+        25.16
+      ],
+      "maxSpeed": 1.0033812622274578
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.13,
+        1.34,
+        25.44
+      ],
+      "maxSpeed": 0.9196487929421577
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.12,
+        0.2,
+        25.18
+      ],
+      "maxSpeed": 0.954015390079959
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.23,
+        1.78,
+        25.76
+      ],
+      "maxSpeed": 0.9054248766675846
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.35,
+        -0.88,
+        24.79
+      ],
+      "maxSpeed": 1.0044658640019313
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.59,
+        0.3,
+        24.69
+      ],
+      "maxSpeed": 0.8485608682132617
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.26,
+        -0.21,
+        25.14
+      ],
+      "maxSpeed": 0.9981884444740703
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.22,
+        -0.14,
+        25.13
+      ],
+      "maxSpeed": 0.8170491275712679
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.32,
+        -0.3,
+        25.19
+      ],
+      "maxSpeed": 0.9828457627554595
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.15,
+        1.63,
+        25.66
+      ],
+      "maxSpeed": 0.8110883470506162
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.55,
+        -0.3,
+        24.68
+      ],
+      "maxSpeed": 1.1308744336739938
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.34,
+        -1.07,
+        24.84
+      ],
+      "maxSpeed": 1.0454652830622446
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.06,
+        -1.45,
+        25.48
+      ],
+      "maxSpeed": 1.1730270750378113
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.11,
+        -1.85,
+        25.75
+      ],
+      "maxSpeed": 1.0454506918605007
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.54,
+        -1.55,
+        25.6
+      ],
+      "maxSpeed": 1.173796392655985
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.04,
+        -2.1,
+        26.03
+      ],
+      "maxSpeed": 1.0454476926464813
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.14,
+        -2.31,
+        25.54
+      ],
+      "maxSpeed": 1.1109855335852201
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.01,
+        -1.88,
+        25.22
+      ],
+      "maxSpeed": 1.1308771965648217
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.06,
+        -2.23,
+        26.09
+      ],
+      "maxSpeed": 1.015352747247838
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.33,
+        -2.51,
+        26.45
+      ],
+      "maxSpeed": 1.127704585950681
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.3,
+        -1.14,
+        25.4
+      ],
+      "maxSpeed": 1.0657692452453897
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.4,
+        -1.61,
+        25.64
+      ],
+      "maxSpeed": 1.0459514215384302
+    }
+  ],
+  "slope": [
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.64,
+        -0.31,
+        24.68
+      ],
+      "maxSpeed": 1.0376757156988141
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.09,
+        0.24,
+        24.68
+      ],
+      "maxSpeed": 1.0100626453941794
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.33,
+        -0.11,
+        25.12
+      ],
+      "maxSpeed": 1.0389760307457139
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.01,
+        -0.04,
+        25.12
+      ],
+      "maxSpeed": 1.0135845445821952
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.39,
+        0.01,
+        25.17
+      ],
+      "maxSpeed": 1.034516299250235
+    },
+    {
+      "speed": 0.15,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.61,
+        0.02,
+        25.17
+      ],
+      "maxSpeed": 1.0096582664732054
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.35,
+        0.11,
+        24.67
+      ],
+      "maxSpeed": 1.048129201012198
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.71,
+        0.43,
+        24.7
+      ],
+      "maxSpeed": 1.0055400852589589
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.49,
+        -0.35,
+        25.14
+      ],
+      "maxSpeed": 1.0353513042885676
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.48,
+        -0.29,
+        25.14
+      ],
+      "maxSpeed": 1.0085836126555028
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.41,
+        -0.25,
+        25.18
+      ],
+      "maxSpeed": 1.025678971510391
+    },
+    {
+      "speed": 0.15,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.76,
+        -0.36,
+        25.19
+      ],
+      "maxSpeed": 1.0002719497299664
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.44,
+        -0.03,
+        24.66
+      ],
+      "maxSpeed": 1.1057994576476953
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.33,
+        -0.16,
+        24.67
+      ],
+      "maxSpeed": 1.0589697329055299
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.23,
+        -0.12,
+        25.12
+      ],
+      "maxSpeed": 1.0735865065278445
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.26,
+        -0.04,
+        25.12
+      ],
+      "maxSpeed": 1.0580710604673191
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.14,
+        -0.09,
+        25.17
+      ],
+      "maxSpeed": 1.0899237755933961
+    },
+    {
+      "speed": 0.35,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.28,
+        -0.2,
+        25.17
+      ],
+      "maxSpeed": 1.0563256572851798
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.55,
+        -0.37,
+        24.69
+      ],
+      "maxSpeed": 1.0843221140284747
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.38,
+        -0.85,
+        24.78
+      ],
+      "maxSpeed": 1.0583950465547645
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.8,
+        -0.11,
+        25.13
+      ],
+      "maxSpeed": 1.0788890958429578
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.29,
+        -0.07,
+        25.13
+      ],
+      "maxSpeed": 1.0524051946972512
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.56,
+        0.01,
+        25.17
+      ],
+      "maxSpeed": 1.0787875877527136
+    },
+    {
+      "speed": 0.35,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.39,
+        -0.03,
+        25.18
+      ],
+      "maxSpeed": 1.052552337391377
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.91,
+        -0.18,
+        24.67
+      ],
+      "maxSpeed": 1.2204931974120168
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.51,
+        -0.03,
+        24.66
+      ],
+      "maxSpeed": 1.164697693425973
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.4,
+        -0.46,
+        25.15
+      ],
+      "maxSpeed": 1.2186487537697335
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.52,
+        -0.09,
+        25.26
+      ],
+      "maxSpeed": 1.1645445721011016
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.64,
+        -0.17,
+        25.17
+      ],
+      "maxSpeed": 1.212233230797889
+    },
+    {
+      "speed": 0.6,
+      "offset": 0,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.04,
+        -0.04,
+        25.17
+      ],
+      "maxSpeed": 1.1599126297192333
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.02,
+        -0.53,
+        24.71
+      ],
+      "maxSpeed": 1.208054284306711
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.59,
+        0.01,
+        24.67
+      ],
+      "maxSpeed": 1.1516522672273293
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.54,
+        -0.72,
+        25.2
+      ],
+      "maxSpeed": 1.2065969173187618
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 30.9,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.62,
+        -0.37,
+        25.14
+      ],
+      "maxSpeed": 1.1498945832484755
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.25,
+      "bounce": 0.1,
+      "ok": true,
+      "last": [
+        130.71,
+        -0.69,
+        25.25
+      ],
+      "maxSpeed": 1.2002071789026922
+    },
+    {
+      "speed": 0.6,
+      "offset": 2,
+      "diameter": 31,
+      "friction": 0.45,
+      "bounce": 0.3,
+      "ok": true,
+      "last": [
+        130.93,
+        -0.41,
+        25.19
+      ],
+      "maxSpeed": 1.157066164330987
+    }
+  ]
+}
